@@ -359,6 +359,20 @@
     font-size: 0.92rem;
     line-height: 1.55;
 }
+.project-details > .project-authors {
+    font-size: 0.82rem;
+    line-height: 1.6;
+}
+.project-author-self {
+    color: #174f95;
+    background: #eaf2fc;
+    border-radius: 3px;
+    padding: 0.05em 0.25em;
+    font-weight: 800;
+}
+.project-details > .project-publication {
+    font-size: 0.85rem;
+}
 .project-actions {
     display: flex;
     flex-wrap: wrap;
@@ -950,3 +964,10 @@ img, .img-fluid, .about-portrait, .pf-img img, .collapse-inner img {
     section { padding: 5% 3%; }
 }
 
+
+#egox h3 a,
+#egox h3 a:visited,
+#egox h3 a:hover,
+#egox h3 a:focus {
+    color: #000 !important;
+}
